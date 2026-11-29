@@ -49,8 +49,8 @@ The following steps were performed:
 |---|---|
 | ECommerce_Analysis.ipynb | Python analysis notebook |
 | dataset.csv | Sample e-commerce dataset |
-| dashboard.html | Interactive Plotly dashboard |
-| Reflection.docx | Project reflection |
+| dashboard (1).html | Interactive Plotly dashboard |
+| ReflectioN.docx | Project reflection |
 
 ## 7. Results and Findings
 The analysis helps compare sales across product categories and individual products. It also shows the relationship between product prices and quantities sold. The visualisations make the sales information easier to understand.
@@ -63,4 +63,4 @@ This project demonstrates how Python libraries can be used for basic e-commerce 
 2. Open `ECommerce_Analysis.ipynb` in Google Colab.
 3. Upload `dataset.csv` if required.
 4. Run the notebook cells in order.
-5. Open `dashboard.html` in a web browser to view the interactive dashboard.
+5. Open `dashboard (1).html` in a web browser to view the interactive dashboard.
